@@ -23,7 +23,7 @@ def PoorMansWordCount(file_name):
     
     for line in fin:
         Nlines += 1 # Everytime we read a line, we count it ...
-        Nchar += len(line) # increment by the length of the line you just read ... We can find the length of instring using the len() command
+        Nchar += len(line) # increment by the length of the line you just read ... We can find the length of line using the len() command
         Nword += len(line.split()) # increment of the length of the list you get by splitting the line on whitespace ... use .split()
 
     print(f'Number of lines in {file_name} is {Nlines}.')     
