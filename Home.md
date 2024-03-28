@@ -22,9 +22,9 @@ def PoorMansWordCount(file_name):
     Nlines = 0
     
     for line in fin:
-        Nlines += 1 # Everytime we read a line, we count it ...
-        Nchar += len(line) # increment by the length of the line you just read ... We can find the length of line using the len() command
-        Nword += len(line.split()) # increment of the length of the list you get by splitting the line on whitespace ... use .split()
+        Nlines += 1 # Everytime we read a line, we count it
+        Nchar += len(line) # increment by the length of the line you just read
+        Nword += len(line.split()) # increment of the length of the list you get by splitting the line on whitespace
 
     print(f'Number of lines in {file_name} is {Nlines}.')     
     print(f'Number of words in {file_name} is {Nword}.')     
@@ -45,6 +45,6 @@ PoorMansWordCount('Data/PLimerick')
 
 PoorMansWordCount('Data/ObamaFirstInagural.tex')
 ```
-Open [Anaconda Notebook](https://anaconda.cloud/share/notebooks/9ad6ac82-4913-428e-938e-80a343765fe4/overview) to run code or download lab file in depository.
+Open [Anaconda Notebook](https://anaconda.cloud/share/notebooks/9ad6ac82-4913-428e-938e-80a343765fe4/overview) or download Lab 2 file in depository upload to your own notebook to run code.
 
 ## Conclusion
