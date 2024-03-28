@@ -5,7 +5,9 @@ Date: 4/4/2024
 
 ## Summary
 
-The purpose of this lab was to introduce the python coding language. The 
+The purpose of this lab was 
+
+This lab involved writing a funtion that could count the number of lines, words, and characters in a file.
 
 ## Code
 Python Function to count characters, words, and lines in a file:
