@@ -5,9 +5,7 @@ Date: 4/4/2024
 
 ## Summary
 
-The purpose of this lab was 
-
-This lab involved writing a funtion that could count the number of lines, words, and characters in a file.
+The purpose of this lab was provide further background in the Python programming language, building off of what was learned in the previous lab. In addition to putting newly earned commands, like len(), into use, we were also encouraged to use the AI assistant to help write and debug code. The main goal of the lab was to write a funtion that could count the number of lines, words, and characters in a file. This function works by opening the given file for reading only, initializing variables, using a for loop to count each type of variable, and printing the resulting values found for each variable.
 
 ## Code
 Python Function to count characters, words, and lines in a file:
@@ -35,7 +33,7 @@ def PoorMansWordCount(file_name):
     return None
 
 ```
-Test solution:
+Using the files in the data folder, test the function with the following: 
 ``` python
 # Test your solution on the PLimerick file ...
 
@@ -47,6 +45,8 @@ PoorMansWordCount('Data/PLimerick')
 
 PoorMansWordCount('Data/ObamaFirstInagural.tex')
 ```
-Open [Anaconda Notebook](https://anaconda.cloud/share/notebooks/fdcbfab8-73d0-4620-9a33-fd16abd034f4/overview) or download Lab 2 file in depository upload to your own notebook to run code.
+Open [Anaconda Notebook](https://anaconda.cloud/share/notebooks/fdcbfab8-73d0-4620-9a33-fd16abd034f4/overview) or download lab file in depository to run code.
 
 ## Conclusion
+
+This lab showed an example of the limitations of coding. In addition to counting characters, words, and lines, we tried to make the code count sentences as well. We did this by using len(line.split('.')), which would count a sentence each time there was a period. We realized this was not a perfect solution, as there was an instance in the file being read where a period was used to abbreviate, to the code counted a sentence where there was not one. In addition sentences can end with other punctuation, like an exclamation point or questions mark.
